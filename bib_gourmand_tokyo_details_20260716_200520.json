@@ -1,0 +1,2680 @@
+[
+  {
+    "name": "Shutei Tanaka",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/shutei-tanaka",
+    "cuisine": "Yakitori",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1218218",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/590343fbb1174de1b12466c60569d670.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Shutei Tanaka",
+      "address": "3-25-7 Sumida, Sumida-ku, Tokyo, 131-0031, Japan",
+      "details": {
+        "Cuisine": "Yakitori",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "A competitive performance in yakitori run by two brothers, both hailing from other disciplines of Japanese cuisine. Dinner is served prix fixe, with the brothers taking turns serving. Chicken skewers are mainly served salted, keeping the focus on the flavour of the locally raised chicken. As the name ‘Shutei’, meaning something like pub, suggests, the neatly cut snacks and yakitori keep the sake going down smoothly. A number of choices are available for the final dish. Enjoy the ‘baton relay’ of the oyakodon, with the younger brother grilling the chicken and the elder brother wrapping it in egg.\nFacilities & Services\n+81 3-3617-6615\nLocation\nMonday\nclosed\nTuesday\nclosed\nWednesday\n5 PM-10 PM\nThursday\n5 PM-10 PM\nFriday\n5 PM-10 PM\nSaturday\n5 PM-10 PM\nSunday\n5 PM-10 PM",
+      "phone": "+81 3-3617-6615",
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {
+        "Monday": "closed",
+        "Tuesday": "closed",
+        "Wednesday": "5 PM-10 PM",
+        "Thursday": "5 PM-10 PM",
+        "Friday": "5 PM-10 PM",
+        "Saturday": "5 PM-10 PM",
+        "Sunday": "5 PM-10 PM"
+      },
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Sobakappo Nagano",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/sobakappo-nagano",
+    "cuisine": "Soba",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1240865",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/3b64edc4069142979a663afb76b61064.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Sobakappo Nagano",
+      "address": "2-20-6 Higashimukojima, Sumida-ku, Tokyo, 131-0032, Japan",
+      "details": {
+        "Cuisine": "Soba",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "The name ‘Sobakappo’ encapsulates the chef’s career....",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Asakusa Hirayama",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/asakusa-hirayama",
+    "cuisine": "Soba",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1199822",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/c660ed6736014ea290a24432e06cc17e.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Asakusa Hirayama",
+      "address": "1-3-14 Nishiasakusa, Taito-ku, Tokyo, 111-0035, Japan",
+      "details": {
+        "Cuisine": "Soba",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "Asakusa Hirayama hangs out its shop curtain near Kappabashi; the calligraphy is done by...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "noura",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/noura",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194122",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/ccf11c69330e42b391dee828e760934a.jpeg?w=500&format=webp",
+    "details": {
+      "name": "noura",
+      "address": "4-10-6 Asakusa, Taito-ku, Tokyo, 111-0032, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "The name means ‘behind’, as in...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Hatsuogawa",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/hatsuogawa",
+    "cuisine": "Unagi / Freshwater Eel",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1195724",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/b2664c8a3cc4433bbe3b721a778a3974.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Hatsuogawa",
+      "address": "2-8-4 Kaminarimon, Taito-ku, Tokyo, 111-0034, Japan",
+      "details": {
+        "Cuisine": "Unagi / Freshwater Eel",
+        "Price": "¥¥",
+        "Good for": "Eat like a local"
+      },
+      "description": "A veteran eel shop loved by Asakusa locals since...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "grill GRAND",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/grill-grand",
+    "cuisine": "Yoshoku",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1207930",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/93a089cccf31410382579ede54dc65e1.jpeg?w=500&format=webp",
+    "details": {
+      "name": "grill GRAND",
+      "address": "3-24-6 Asakusa, Taito-ku, Tokyo, 111-0032, Japan",
+      "details": {
+        "Cuisine": "Yoshoku",
+        "Price": "¥",
+        "Good for": "Family Friendly"
+      },
+      "description": "Beloved in Asakusa for three generations,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Onigiri Asakusa Yadoroku",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/onigiri-asakusa-yadoroku",
+    "cuisine": "Onigiri",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193888",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/82092126bb09481fb7315b02580ea430.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Onigiri Asakusa Yadoroku",
+      "address": "3-9-10 Asakusa, Taito-ku, Tokyo, 111-0032, Japan",
+      "details": {
+        "Cuisine": "Onigiri",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "This family has been serving onigiri in...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Ramenya Toy Box",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/ramenya-toy-box",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194225",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/e9a4e586aabc40bfb1044f2ccdc15874.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Ramenya Toy Box",
+      "address": "1-1-3 Higashinippori, Arakawa-ku, Tokyo, 116-0014, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Worth Queueing For\n                                    \n                                        Solo dining"
+      },
+      "description": "The chef’s starting point is the...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "wokotote",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/wokotote",
+    "cuisine": "Japanese",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1212774",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/60048950831342208da34eee44723308.jpeg?w=500&format=webp",
+    "details": {
+      "name": "wokotote",
+      "address": "2-35-1 Nezu, Bunkyo-ku, Tokyo, 113-0031, Japan",
+      "details": {
+        "Cuisine": "Japanese",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The chef studied the art of kaiseki...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Ponta Honke",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/ponta-honke",
+    "cuisine": "Yoshoku",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194171",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/2b06a089f115451381cf0f347b1c42d0.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Ponta Honke",
+      "address": "3-23-3 Ueno, Taito-ku, Tokyo, 110-0005, Japan",
+      "details": {
+        "Cuisine": "Yoshoku",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Groups"
+      },
+      "description": "Since its inception in 1905, this...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "TRATTORIA BUCA'MASSIMO",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/trattoria-buca-massimo",
+    "cuisine": "Italian",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194088",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/1ce9f81f2d0c4ebcbf73f0f768edf517.jpeg?w=500&format=webp",
+    "details": {
+      "name": "TRATTORIA BUCA'MASSIMO",
+      "address": "1-24-11 Tomioka, Koto-ku, Tokyo, 135-0047, Japan",
+      "details": {
+        "Cuisine": "Italian",
+        "Price": "¥¥"
+      },
+      "description": "‘A backstreet Italian eatery’...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Sugita",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/sugita",
+    "cuisine": "Tonkatsu",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193993",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/008a0850789e45bf8e4e402d7e20de0c.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Sugita",
+      "address": "3-8-3 Kotobuki, Taito-ku, Tokyo, 111-0042, Japan",
+      "details": {
+        "Cuisine": "Tonkatsu",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "‘Tonkatsu is food for the masses’,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Ma Poule",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/ma-poule",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1213418",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/23d56b1b824d4e48a9ef0f541345ef97.jpg?w=500&format=webp",
+    "details": {
+      "name": "Ma Poule",
+      "address": "2-19-17 Nishikata, Bunkyo-ku, Tokyo, 113-0024, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "The chef opened a small restaurant,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Edosoba Hosokawa",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/edosoba-hosokawa",
+    "cuisine": "Soba",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193873",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/6c256e3d6584422b9215562358607951.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Edosoba Hosokawa",
+      "address": "1-6-5 Kamezawa, Sumida-ku, Tokyo, 130-0014, Japan",
+      "details": {
+        "Cuisine": "Soba",
+        "Price": "¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "An old-school soba shop founded by a Katsushika-born...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Hamacho Kaneko",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/hamacho-kaneko",
+    "cuisine": "Soba",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194133",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/e0c330b5c602427fb1f96f9a1ffda9d4.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Hamacho Kaneko",
+      "address": "3-7-3 Nihombashihamacho, Chuo-ku, Tokyo, 103-0007, Japan",
+      "details": {
+        "Cuisine": "Soba",
+        "Price": "¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "The chef loves the culture of soba-mae, which...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "YAMATO",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/yamato-1194199",
+    "cuisine": "Izakaya",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194199",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/3887cd874f6542249b534774d9902ba9.jpg?w=500&format=webp",
+    "details": {
+      "name": "YAMATO",
+      "address": "16-3 Nihombashitomizawacho, Chuo-ku, Tokyo, 103-0006, Japan",
+      "details": {
+        "Cuisine": "Izakaya",
+        "Price": "¥¥"
+      },
+      "description": "Here the speciality is chargrilled vegetables...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Tompachitei",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/tompachitei",
+    "cuisine": "Tonkatsu",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194103",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/5bd6e8c7bced4e95b95e3a22e1971f17.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Tompachitei",
+      "address": "4-3-4 Ueno, Taito-ku, Tokyo, 110-0005, Japan",
+      "details": {
+        "Cuisine": "Tonkatsu",
+        "Price": "¥",
+        "Good for": "Worth Queueing For\n                                    \n                                        Solo dining"
+      },
+      "description": "This popular spot lies in a back-alley...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Ittoan",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/ittoan",
+    "cuisine": "Soba",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193863",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/08102e3763514a5a8953716900b95ee6.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Ittoan",
+      "address": "2-16-10 Higashijujo, Kita-ku, Tokyo, 114-0001, Japan",
+      "details": {
+        "Cuisine": "Soba",
+        "Price": "¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "The chef helps out on farms all over...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Biriyani Osawa",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/biriyani-osawa",
+    "cuisine": "Indian",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1240749",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/d78a4ea270e94686842413433bb2df5a.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Biriyani Osawa",
+      "address": "B1F, 1-15-12 Uchikanda, Chiyoda-ku, Tokyo, 101-0047, Japan",
+      "details": {
+        "Cuisine": "Indian",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "Once served in royal courts, biryani later...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Japanese Ramen Gokan",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/japanese-ramen-gokan",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1210211",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/7e4ede975a204c11a782e5241c766c20.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Japanese Ramen Gokan",
+      "address": "2-57-2 Higashiikebukuro, Toshima-ku, Tokyo, 170-0013, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The food looks great, the aroma whets the appetite,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Yaesu Unagi Hashimoto",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/yaesu-unagi-hashimoto",
+    "cuisine": "Unagi / Freshwater Eel",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1217754",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/1ae56600066f497ba208b2f1db2a96cf.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Yaesu Unagi Hashimoto",
+      "address": "1-5-10 Yaesu, Chuo-ku, Tokyo, 103-0028, Japan",
+      "details": {
+        "Cuisine": "Unagi / Freshwater Eel",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "An old wooden sign catches the eye: ‘Unagi – eat this, and there is no need...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Hashimoto",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/hashimoto",
+    "cuisine": "Unagi / Freshwater Eel",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194127",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/6e4638a5c4e743ad961beda97a770da8.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Hashimoto",
+      "address": "2-5-7 Suido, Bunkyo-ku, Tokyo, 112-0005, Japan",
+      "details": {
+        "Cuisine": "Unagi / Freshwater Eel",
+        "Price": "¥",
+        "Good for": "Iconic\n                                    \n                                        Eat like a local"
+      },
+      "description": "The hiragana character ‘u’ (for unagi, ‘eel’)...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Negima",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/negima",
+    "cuisine": "Japanese",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194119",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/05a213b864da43b0987c3a97e5474d37.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Negima",
+      "address": "B1F, 2-31-19 Kitaotsuka, Toshima-ku, Tokyo, 170-0004, Japan",
+      "details": {
+        "Cuisine": "Japanese",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "Negima-nabe, a tuna and spring onion...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Chukasoba Ginza Hachigou",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/chukasoba-ginza-hachigo",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194050",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/e94dc2d44b0445d689c9b7b5dc95e306.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Chukasoba Ginza Hachigou",
+      "address": "3-14-2 Ginza, Chuo-ku, Tokyo, 104-0061, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "Aiming to provide a full-course...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "HOPPERS",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/hoppers-1206470",
+    "cuisine": "Sri Lankan",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1206470",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/ea1aa79f850e4cce90b7e9dd7496b145.jpeg?w=500&format=webp",
+    "details": {
+      "name": "HOPPERS",
+      "address": "7-1 Nihombashikabutocho, Chuo-ku, Tokyo, 103-0026, Japan",
+      "details": {
+        "Cuisine": "Sri Lankan",
+        "Price": "¥¥"
+      },
+      "description": "Love of spices inspires the chef of this...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "ARROCERÍA La Panza",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/arroceria-la-panza",
+    "cuisine": "Spanish",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193850",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/cd630a21d7164b179dab72219568a1d3.jpg?w=500&format=webp",
+    "details": {
+      "name": "ARROCERÍA La Panza",
+      "address": "1-15-8 Ginza, Chuo-ku, Tokyo, 104-0061, Japan",
+      "details": {
+        "Cuisine": "Spanish",
+        "Price": "¥¥"
+      },
+      "description": "This restaurant specialises in Spanish...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "SANTOSHAM",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/santosham",
+    "cuisine": "Indian",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1201781",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/450f04bd32dd4d70803dcc4f76346ee6.jpeg?w=500&format=webp",
+    "details": {
+      "name": "SANTOSHAM",
+      "address": "2F, 3-2 Kandaogawamachi, Chiyoda-ku, Tokyo, 101-0052, Japan",
+      "details": {
+        "Cuisine": "Indian",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The cuisine of Kerala, a state on...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Watabe",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/watabe",
+    "cuisine": "Unagi / Freshwater Eel",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194262",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/809f304f31084677892908b840a1fdf5.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Watabe",
+      "address": "1-9-14 Koishikawa, Bunkyo-ku, Tokyo, 112-0002, Japan",
+      "details": {
+        "Cuisine": "Unagi / Freshwater Eel",
+        "Price": "¥¥",
+        "Good for": "Iconic\n                                    \n                                        Eat like a local"
+      },
+      "description": "Watabe was founded as a fishmonger but morphed...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Katchar Batchar",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/katchar-batchar",
+    "cuisine": "Indian",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1195722",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/ffadf740a7dc4c0b849faccbc599c3d4.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Katchar Batchar",
+      "address": "2F, 3-2-10 Minamiotsuka, Toshima-ku, Tokyo, 170-0005, Japan",
+      "details": {
+        "Cuisine": "Indian",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "From the north, butter chicken;...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "LA BETTOLA da Ochiai",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/la-bettola-da-ochiai",
+    "cuisine": "Italian",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194222",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/9a277ab02b95466c953008b19a63acfb.jpeg?w=500&format=webp",
+    "details": {
+      "name": "LA BETTOLA da Ochiai",
+      "address": "1-21-2 Ginza, Chuo-ku, Tokyo, 104-0061, Japan",
+      "details": {
+        "Cuisine": "Italian",
+        "Price": "¥¥",
+        "Good for": "Groups"
+      },
+      "description": "‘La Bettola’ is Italian for ‘the...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Katsuyoshi",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/katsuyoshi",
+    "cuisine": "Tonkatsu",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193900",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/162762fb15ea4e1b853e3aa6b0340ed8.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Katsuyoshi",
+      "address": "3-4-11 Nihombashiningyocho, Chuo-ku, Tokyo, 103-0013, Japan",
+      "details": {
+        "Cuisine": "Tonkatsu",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "You’ll find Katsuyoshi in a back-alley...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Ginza HARU CHAN Ramen",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/ginza-haru-chan-ramen",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1240750",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/3baea9e5ee4945c68663dd887b745460.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Ginza HARU CHAN Ramen",
+      "address": "3-11-6 Ginza, Chuo-ku, Tokyo, 104-0061, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Worth Queueing For\n                                    \n                                        Solo dining"
+      },
+      "description": "The chef, known to all as Haru-chan, pours all her energies into...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Sosakumenkobo NAKIRYU",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/sosakumenkobo-nakiryu",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194026",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/17d922103c50449fa11f5fe90959e623.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Sosakumenkobo NAKIRYU",
+      "address": "2-34-4 Minamiotsuka, Toshima-ku, Tokyo, 170-0005, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Worth Queueing For\n                                    \n                                        Solo dining"
+      },
+      "description": "‘Nakiryu’ means ‘roaring dragon’. The name is rich with meaning: it’s a...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Loiseau de France",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/loiseau-de-france",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1218245",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/d14215ad3564491190ba139c7a7debe2.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Loiseau de France",
+      "address": "15 Ichigayafunagawaramachi, Shinjuku-ku, Tokyo, 162-0826, Japan",
+      "details": {
+        "Cuisine": "French, Traditional Cuisine",
+        "Price": "¥¥"
+      },
+      "description": "Inside Institut Français de...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Les Copains de DOMINIQUE BOUCHET",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/les-copains-de-dominique-bouchet",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194247",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/ba059add41ae44b1ae5420b0340a73ab.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Les Copains de DOMINIQUE BOUCHET",
+      "address": "B1F, 5-1-8 Ginza, Chuo-ku, Tokyo, 104-0061, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "A bistro by Dominique Bouchet....",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Mejiro Shunkotei",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/mejiro-shunkotei",
+    "cuisine": "Yoshoku",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194186",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/ca30ceba2a664638b6738939ef6d2f38.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Mejiro Shunkotei",
+      "address": "2F, Trad Mejiro, 2-39-1 Mejiro, Toshima-ku, Tokyo, 171-0031, Japan",
+      "details": {
+        "Cuisine": "Yoshoku",
+        "Price": "¥¥",
+        "Good for": "Family Friendly"
+      },
+      "description": "‘Novel yet nostalgic Western food’...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Yakitori SANKA",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/yakitori-sanka",
+    "cuisine": "Yakitori",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1206656",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/c18419dc3e924c7a84d234ad9e6b035d.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Yakitori SANKA",
+      "address": "2F, 64-4 Yaraicho, Shinjuku-ku, Tokyo, 162-0805, Japan",
+      "details": {
+        "Cuisine": "Yakitori",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "A former hairdresser, the chef puts his...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Soba Osame",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/soba-osame",
+    "cuisine": "Soba",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194027",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/6aea478ab57b4f298c98d12232e5703a.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Soba Osame",
+      "address": "3-21-5 Shimochiai, Shinjuku-ku, Tokyo, 161-0033, Japan",
+      "details": {
+        "Cuisine": "Soba",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "With close cooperation with food producers...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "GINZA KATSUKAMI II",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/ginza-katsukami-ii",
+    "cuisine": "Tonkatsu",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1217982",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/00b3e42a3dbb4a26bd1357fa8ae54f2b.jpg?w=500&format=webp",
+    "details": {
+      "name": "GINZA KATSUKAMI II",
+      "address": "4F, Kojun Bldg, 6-8-7 Ginza, Chuo-ku, Tokyo, 104-0061, Japan",
+      "details": {
+        "Cuisine": "Tonkatsu",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "Service at this tonkatsu restaurant is prix fixe only. Along with the familiar...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Mejiro Zorome",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/mejiro-zorome",
+    "cuisine": "Unagi / Freshwater Eel",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1195643",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/87fa0c56be5b44ac8a5575eb2dab115b.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Mejiro Zorome",
+      "address": "B1F, 3-3-1 Mejiro, Toshima-ku, Tokyo, 171-0031, Japan",
+      "details": {
+        "Cuisine": "Unagi / Freshwater Eel",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "Unagi are dressed, skewered and grilled...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Le Nougat",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/le-nougat",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1214700",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/1662111d27124323b120ac78f7e844a2.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Le Nougat",
+      "address": "6-12-2 Ginza, Chuo-ku, Tokyo, 104-0061, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "The restaurant’s name is inspired...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "L'AMITIE",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/l-amitie-1194223",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194223",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/f3f7130cfff84461880ae07024ca15ab.jpeg?w=500&format=webp",
+    "details": {
+      "name": "L'AMITIE",
+      "address": "2-9-12 Takadanobaba, Shinjuku-ku, Tokyo, 169-0075, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "Apprenticing at a bistro in Paris,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Tempura Kakiage Yukimura",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/tempura-kakiage-yukimura",
+    "cuisine": "Tempura",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1200419",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/001b7dc92eb648299c54259e4ad3c798.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Tempura Kakiage Yukimura",
+      "address": "6-13-13 Shimbashi, Minato-ku, Tokyo, 105-0004, Japan",
+      "details": {
+        "Cuisine": "Tempura",
+        "Price": "¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "‘Cheerful, fun, exciting’ sums up...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Tonkatsu Hinata",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/tonkatsu-hinata",
+    "cuisine": "Tonkatsu",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194101",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/4ec0ab648f49445ead3daf0274133609.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Tonkatsu Hinata",
+      "address": "2-13-9 Takadanobaba, Shinjuku-ku, Tokyo, 169-0075, Japan",
+      "details": {
+        "Cuisine": "Tonkatsu",
+        "Price": "¥",
+        "Good for": "Worth Queueing For\n                                    \n                                        Solo dining"
+      },
+      "description": "Tonkatsu Hinata sources pork from...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Meishan",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/meishan",
+    "cuisine": "Chinese",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194184",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/139543adc550444581b38266ea629712.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Meishan",
+      "address": "37-39 Yokoteramachi, Shinjuku-ku, Tokyo, 162-0831, Japan",
+      "details": {
+        "Cuisine": "Chinese",
+        "Price": "¥¥"
+      },
+      "description": "Two sisters run this Sichuan restaurant,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Kyorakutei",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/kyorakutei",
+    "cuisine": "Soba",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193918",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/f67dc31131894685a7ca41d54a8922ea.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Kyorakutei",
+      "address": "3-6 Kagurazaka, Shinjuku-ku, Tokyo, 162-0825, Japan",
+      "details": {
+        "Cuisine": "Soba",
+        "Price": "¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "The queue forms before the doors open. The reason...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Osteria da K. [káppa]",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/osteria-da-k-kappa",
+    "cuisine": "Italian",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193882",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/dc8e86f9686c414da507f51396e5e691.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Osteria da K. [káppa]",
+      "address": "5F, 8-7-2 Ginza, Chuo-ku, Tokyo, 104-0061, Japan",
+      "details": {
+        "Cuisine": "Italian",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "An osteria presented by a sushi...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Bistrot Vivienne",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/bistrot-vivienne",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1200563",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/aaa62b67bff242cd939a583c5b608322.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Bistrot Vivienne",
+      "address": "4-13-19 Ginza, Chuo-ku, Tokyo, 104-0061, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "A bistro run by a sommelier and...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Confidant",
+    "link": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/confidant",
+    "cuisine": "Contemporary",
+    "price": "$$$$",
+    "location": "Brooklyn, NY, USA",
+    "city": "Brooklyn",
+    "region": "New York State",
+    "district": "Brooklyn",
+    "distinction": "",
+    "michelin_id": "1251343",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/1d0d00783207404a9469a48060dff41a.jpeg?format=webp",
+    "details": {
+      "name": "Confidant",
+      "address": "127 Atlantic Ave., Brooklyn, NY, 11201, USA",
+      "details": {
+        "Cuisine": "Contemporary",
+        "Price": "$$$$",
+        "Good for": "Date night\n                                    \n                                        Trending"
+      },
+      "description": "Exposed brick walls decorated with vintage...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Cynthia",
+    "link": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/cynthia",
+    "cuisine": "Contemporary",
+    "price": "$$$$",
+    "location": "New York, NY, USA",
+    "city": "New York",
+    "region": "New York State",
+    "district": "Manhattan",
+    "distinction": "",
+    "michelin_id": "1250338",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/70c2bdc8d84c4e84901e759219bbd490.jpeg?format=webp",
+    "details": {
+      "name": "Cynthia",
+      "address": "32 Jones St., New York, NY, 10014, USA",
+      "details": {
+        "Cuisine": "Contemporary",
+        "Price": "$$$$"
+      },
+      "description": "Personal and heartfelt, this intimate restaurant...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "arthur",
+    "link": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/arthur",
+    "cuisine": "French Contemporary",
+    "price": "$$$",
+    "location": "Brooklyn, NY, USA",
+    "city": "Brooklyn",
+    "region": "New York State",
+    "district": "Brooklyn",
+    "distinction": "",
+    "michelin_id": "1251341",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/993bc1536ebe4e729628b485eae3aa22.jpg?format=webp",
+    "details": {
+      "name": "arthur",
+      "address": "132 Franklin St., Brooklyn, NY, 11222, USA",
+      "details": {
+        "Cuisine": "French Contemporary",
+        "Price": "$$$",
+        "Good for": "Outdoor dining\n                                    \n                                        Trending"
+      },
+      "description": "You could easily walk right past arthur,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "YŪGIN",
+    "link": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/yugin",
+    "cuisine": "Japanese",
+    "price": "$$$$",
+    "location": "New York, NY, USA",
+    "city": "New York",
+    "region": "New York State",
+    "district": "Manhattan",
+    "distinction": "",
+    "michelin_id": "1247963",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/e039ea17378940b181882cdf40fa8a4f.jpeg?format=webp",
+    "details": {
+      "name": "YŪGIN",
+      "address": "767 5th Ave., New York, NY, 10153, USA",
+      "details": {
+        "Cuisine": "Japanese, Sushi",
+        "Price": "$$$$"
+      },
+      "description": "Perched high above Central Park, YŪGIN is...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Ma Cuisine",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/ma-cuisine-1194175",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194175",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/1d18415cfd7d4ca3983956ab0451b472.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Ma Cuisine",
+      "address": "B1F, 1-2-14 Nishiazabu, Minato-ku, Tokyo, 106-0031, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Groups"
+      },
+      "description": "Ratatouille, cassoulet, beef cheek...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Shinrakuki",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/shinrakuki",
+    "cuisine": "Chinese",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1219188",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/ceb9857caf4148cc942f148c23dad432.jpg?w=500&format=webp",
+    "details": {
+      "name": "Shinrakuki",
+      "address": "2-7 Wakaba, Shinjuku-ku, Tokyo, 160-0011, Japan",
+      "details": {
+        "Cuisine": "Chinese",
+        "Price": "¥¥",
+        "Good for": "Family Friendly\n                                    \n                                        Groups"
+      },
+      "description": "‘Hong Kong cuisine and organic wine’...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "RAMEN MATSUI",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/ramen-matsui",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1213188",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/88c8f250f55a442aaa38f66e447c5c8b.jpeg?w=500&format=webp",
+    "details": {
+      "name": "RAMEN MATSUI",
+      "address": "4-25-10 Yotsuya, Shinjuku-ku, Tokyo, 160-0004, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The husband boils the noodles; the wife...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Sushi Mikata",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/sushi-mikata",
+    "cuisine": "Sushi",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1213152",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/101a6f53b62f443bbb4f4af0684c4aff.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Sushi Mikata",
+      "address": "4-1-4 Mita, Minato-ku, Tokyo, 108-0073, Japan",
+      "details": {
+        "Cuisine": "Sushi",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The origins of Sushi Mikata go back...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "T'astous",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/t-astous",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194041",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/2e10105eef4f4c53a42a3ad396beb323.jpeg?w=500&format=webp",
+    "details": {
+      "name": "T'astous",
+      "address": "2-5-21 Minamiazabu, Minato-ku, Tokyo, 106-0047, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "T’astous presents as a ‘neo-bistro’,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "IRUCA TOKYO",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/iruca-tokyo",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1200411",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/53eea0d852f94683b2d8661a91c87c25.jpeg?w=500&format=webp",
+    "details": {
+      "name": "IRUCA TOKYO",
+      "address": "4-12-12 Roppongi, Minato-ku, Tokyo, 106-0032, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Worth Queueing For\n                                    \n                                        Solo dining"
+      },
+      "description": "The chef displays his originality in...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Sushidokoro Shigeru",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/sushidokoro-shigeru",
+    "cuisine": "Sushi",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194005",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/b72c400d0aab4def8381a8578d747d3f.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Sushidokoro Shigeru",
+      "address": "15 Funamachi, Shinjuku-ku, Tokyo, 160-0006, Japan",
+      "details": {
+        "Cuisine": "Sushi",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "The chef chose to hang his noren in his...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Tachigui Sushi Tonari",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/tachigui-sushi-tonari",
+    "cuisine": "Sushi",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1201658",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/3b0575a2d61c4423976516246f10c74b.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Tachigui Sushi Tonari",
+      "address": "2F, 2-8-7 Azabujuban, Minato-ku, Tokyo, 106-0045, Japan",
+      "details": {
+        "Cuisine": "Sushi",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Groups"
+      },
+      "description": "Sushi Tonari means ‘sushi next door’, and indeed Tachigui Sushi Tonari is tucked...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Teuchisoba Jiyusan",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/teuchisoba-jiyusan",
+    "cuisine": "Soba",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1218270",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/f96b22a7d1c940a8a9638991206946eb.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Teuchisoba Jiyusan",
+      "address": "3-1-4 Eharacho, Nakano-ku, Tokyo, 165-0023, Japan",
+      "details": {
+        "Cuisine": "Soba",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "‘Jiyusan’ is a shop on Mejiro Street. The name is a play on the street’s old name,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Matsunozushi",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/matsunozushi",
+    "cuisine": "Sushi",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194176",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/ba962abc33a642ed959116f000a1c264.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Matsunozushi",
+      "address": "2-16-12 Minaminagasaki, Toshima-ku, Tokyo, 171-0052, Japan",
+      "details": {
+        "Cuisine": "Sushi",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "Sushi items lined up inside a glass display case ooze Showa-era ambience....",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Shokudo Wata",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/shokudo-wata",
+    "cuisine": "Izakaya",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1217146",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/c84a44a213d343ec80187e40b6f6e1db.jpg?w=500&format=webp",
+    "details": {
+      "name": "Shokudo Wata",
+      "address": "1-19-11 Shinjuku, Shinjuku-ku, Tokyo, 160-0022, Japan",
+      "details": {
+        "Cuisine": "Izakaya, Japanese",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "Putting to work his experience studying authentic Japanese cuisine, the chef opened...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Night Market",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/night-market-1241936",
+    "cuisine": "South East Asian",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1241936",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/77f958f36ce24e1d86dac0c36b27ddcf.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Night Market",
+      "address": "2-6-6 Shibuya, Shibuya-ku, Tokyo, 150-0002, Japan",
+      "details": {
+        "Cuisine": "South East Asian",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The very name of the restaurant builds...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "le bistrot des bleus",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/le-bistrot-des-bleus",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1212484",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/5ec8037a0dbf48ed8b4569ed63e642fe.jpg?w=500&format=webp",
+    "details": {
+      "name": "le bistrot des bleus",
+      "address": "2F, EAT PLAY WORKS, 5-4-16 Hiro, Shibuya-ku, Tokyo, 150-0012, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The ‘blue’ of this ‘bistro of the blues’ refers to the blue in...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Kinoshita",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/kinoshita-1197753",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1197753",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/e9da3c1e678d450cad4f17b889865f1f.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Kinoshita",
+      "address": "3-37-1 Yoyogi, Shibuya-ku, Tokyo, 151-0053, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "Prix fixe is the rule here, but...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Osobano Kouga",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/osobano-kouga",
+    "cuisine": "Soba",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1196609",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/35cf729b979846f7a011fbc954ba797e.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Osobano Kouga",
+      "address": "2-14-5 Nishiazabu, Minato-ku, Tokyo, 106-0031, Japan",
+      "details": {
+        "Cuisine": "Soba",
+        "Price": "¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "Taste sake and snacks while dining on soba....",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Kuhara",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/koryori-kuhara",
+    "cuisine": "Japanese",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1201197",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/824dfeb883cf4412bba60d24528f23ec.jpg?w=500&format=webp",
+    "details": {
+      "name": "Kuhara",
+      "address": "2-25-38 Higashi, Shibuya-ku, Tokyo, 150-0011, Japan",
+      "details": {
+        "Cuisine": "Japanese",
+        "Price": "¥¥"
+      },
+      "description": "The friendly couple who run Kuhara—the chef...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "L'AS",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/l-as",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1202771",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/c8491946150d44aaac643dba0d39f667.jpeg?w=500&format=webp",
+    "details": {
+      "name": "L'AS",
+      "address": "4-16-3 Minamiaoyama, Minato-ku, Tokyo, 107-0062, Japan",
+      "details": {
+        "Cuisine": "French, Contemporary",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "Simple yet refined fare, enjoyed...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Les six",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/les-six",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1214972",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/36614cd2cbfd44bdac15704b6f554c3d.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Les six",
+      "address": "2F, 5-15-25 Minamiazabu, Minato-ku, Tokyo, 106-0047, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "The chef mixes his own sensibilities into cuisine rooted in...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "BRAMASOLE",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/bramasole",
+    "cuisine": "Italian",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194159",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/ca7c65758f174ab2a23d8898822c0460.jpeg?w=500&format=webp",
+    "details": {
+      "name": "BRAMASOLE",
+      "address": "3-42-5 Jingumae, Shibuya-ku, Tokyo, 150-0001, Japan",
+      "details": {
+        "Cuisine": "Italian",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The chef honed his craft in...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "ROZZO SICILIA",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/rozzo-sicilia",
+    "cuisine": "Italian",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1195319",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/ec01053e900944808e983fbba9ca26c6.jpeg?w=500&format=webp",
+    "details": {
+      "name": "ROZZO SICILIA",
+      "address": "1-1-12 Shirokane, Minato-ku, Tokyo, 108-0072, Japan",
+      "details": {
+        "Cuisine": "Italian",
+        "Price": "¥¥"
+      },
+      "description": "The largest island in the Mediterranean, Sicily has flourished for...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Tonkatsu Nanaido",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/tonkatsu-nanaido",
+    "cuisine": "Tonkatsu",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194098",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/925f1f06395d4dff9e0a5964738b36ee.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Tonkatsu Nanaido",
+      "address": "3-42-11 Jingumae, Shibuya-ku, Tokyo, 150-0001, Japan",
+      "details": {
+        "Cuisine": "Tonkatsu",
+        "Price": "¥",
+        "Good for": "Worth Queueing For\n                                    \n                                        Solo dining"
+      },
+      "description": "As a child, the chef was sometimes...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Torishige",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/torishige",
+    "cuisine": "Pork",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1208220",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/6459c6062233435ab8ee98761013bede.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Torishige",
+      "address": "2-6-5 Yoyogi, Shibuya-ku, Tokyo, 151-0053, Japan",
+      "details": {
+        "Cuisine": "Pork",
+        "Price": "¥¥",
+        "Good for": "Solo dining\n                                    \n                                        Groups"
+      },
+      "description": "This has been in operation since starting...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Los Reyes Magos",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/los-reyes-magos",
+    "cuisine": "Spanish",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194254",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/2bf532a64524434ea5298a976798dd88.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Los Reyes Magos",
+      "address": "5-55-7 Yoyogi, Shibuya-ku, Tokyo, 151-0053, Japan",
+      "details": {
+        "Cuisine": "Spanish",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The second-generation chef passes...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Sushi Yoshino",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/sushi-yoshino",
+    "cuisine": "Sushi",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194012",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/95969d05a274451f93732fec5eeaac3c.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Sushi Yoshino",
+      "address": "B1F, 2-30-2 Chuo, Nakano-ku, Tokyo, 164-0011, Japan",
+      "details": {
+        "Cuisine": "Sushi",
+        "Price": "¥¥"
+      },
+      "description": "The founder of Sushi Yoshino was once...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "IL BALLOND'ORO",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/il-ballond-oro",
+    "cuisine": "Italian",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1200569",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/fa7739362c734e0abef2752d29947392.jpeg?w=500&format=webp",
+    "details": {
+      "name": "IL BALLOND'ORO",
+      "address": "1-24-10 Ebisu, Shibuya-ku, Tokyo, 150-0013, Japan",
+      "details": {
+        "Cuisine": "Italian",
+        "Price": "¥¥"
+      },
+      "description": "The walls are adorned with commemorative...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Yoshoku Edoya",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/yoshoku-edoya",
+    "cuisine": "Yoshoku",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1240815",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/f7f961b16d404c1d9ef8aa5273a0dae3.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Yoshoku Edoya",
+      "address": "6-6-1 Shirokane, Minato-ku, Tokyo, 108-0072, Japan",
+      "details": {
+        "Cuisine": "Yoshoku",
+        "Price": "¥",
+        "Good for": "Solo dining\n                                    \n                                        Family Friendly"
+      },
+      "description": "Yoshoku Edoya traces its establishment...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Katsuo Shokudo",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/katsuo-shokudo",
+    "cuisine": "Japanese",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1196297",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/5607704a85f642b0b9371def8b53c87a.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Katsuo Shokudo",
+      "address": "B1F, 7-12 Uguisudanicho, Shibuya-ku, Tokyo, 150-0032, Japan",
+      "details": {
+        "Cuisine": "Japanese",
+        "Price": "¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "The eye is drawn to the shaver placed...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "LAUBURU",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/lauburu",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194257",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/629a8dcd34624e4292201e5c654dacee.jpeg?w=500&format=webp",
+    "details": {
+      "name": "LAUBURU",
+      "address": "6-8-18 Minamiaoyama, Minato-ku, Tokyo, 107-0062, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "The number ‘64’ on the door refers...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Soba Tajima",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/soba-tajima",
+    "cuisine": "Soba",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194028",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/ce13d2a020be4a76b47eaed846fd2937.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Soba Tajima",
+      "address": "3-8-6 Nishiazabu, Minato-ku, Tokyo, 106-0031, Japan",
+      "details": {
+        "Cuisine": "Soba",
+        "Price": "¥",
+        "Good for": "Solo dining\n                                    \n                                        Eat like a local"
+      },
+      "description": "A soba shop well stocked with vegetable...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "AlCeppo",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/alceppo",
+    "cuisine": "Italian",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1201866",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/07b96db7b3b14408972b8ad3d0664458.jpeg?w=500&format=webp",
+    "details": {
+      "name": "AlCeppo",
+      "address": "2F, 1-25-32 Shirokane, Minato-ku, Tokyo, 108-0072, Japan",
+      "details": {
+        "Cuisine": "Italian",
+        "Price": "¥¥"
+      },
+      "description": "Italy and Japan have much in common: a geography elongated north to south,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Yakitori Abe",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/yakitori-abe",
+    "cuisine": "Yakitori",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194192",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/da3b93e4574c4f3bad8892f2b003afdd.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Yakitori Abe",
+      "address": "3-3-4 Kamiosaki, Shinagawa-ku, Tokyo, 141-0021, Japan",
+      "details": {
+        "Cuisine": "Yakitori",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The omakase yakitori selections keep...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Homemade Ramen Muginae",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/homemade-ramen-muginae",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194169",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/21a917c96e984fcebd7a07deb081f98a.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Homemade Ramen Muginae",
+      "address": "6-11-10 Minamioi, Shinagawa-ku, Tokyo, 140-0013, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Worth Queueing For\n                                    \n                                        Solo dining"
+      },
+      "description": "One of the essential processes of wheat...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Ramen Break Beats",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/ramen-break-beats",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1206635",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/95bde8f4e83c4d548643f125b71c4f2c.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Ramen Break Beats",
+      "address": "4-21-19 Meguro, Meguro-ku, Tokyo, 153-0063, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The chef was a DJ in a former life,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Tachiguisushi Sushikawa",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/tachiguisushi-sushikawa",
+    "cuisine": "Sushi",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1212807",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/587a9bcd443d4a438f60d2350fff173c.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Tachiguisushi Sushikawa",
+      "address": "1-62-6 Sasazuka, Shibuya-ku, Tokyo, 151-0073, Japan",
+      "details": {
+        "Cuisine": "Sushi",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "Sushi got its start as hawker food that flourished in Edo (old Tokyo). To...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Lien",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/lien",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194228",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/9deca5b7a07f4e23ab20eec2837c9d91.jpg?w=500&format=webp",
+    "details": {
+      "name": "Lien",
+      "address": "3-5-22 Ikejiri, Setagaya-ku, Tokyo, 154-0001, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "‘Lien’ is French for ‘connection’....",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "BISTRO GLOUTON",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/bistro-glouton",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194144",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/0c1a13c077044ae29778c86b083f8251.jpeg?w=500&format=webp",
+    "details": {
+      "name": "BISTRO GLOUTON",
+      "address": "2-33-7 Ikejiri, Setagaya-ku, Tokyo, 154-0001, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥",
+        "Good for": "Solo dining"
+      },
+      "description": "From down a back alley in Ikejiri,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "falò",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/falo",
+    "cuisine": "Italian",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194153",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/c63d714ef5a247679b538cdc6fcdea8b.jpeg?w=500&format=webp",
+    "details": {
+      "name": "falò",
+      "address": "B1F, 14-10 Daikanyamacho, Shibuya-ku, Tokyo, 150-0034, Japan",
+      "details": {
+        "Cuisine": "Italian",
+        "Price": "¥¥"
+      },
+      "description": "The counter kitchen arrayed around...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "AUDACE",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/audace",
+    "cuisine": "Italian",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193817",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/8cf9a7308de74f188391922411e8950d.jpeg?w=500&format=webp",
+    "details": {
+      "name": "AUDACE",
+      "address": "3-8-1 Kamimeguro, Meguro-ku, Tokyo, 153-0051, Japan",
+      "details": {
+        "Cuisine": "Italian",
+        "Price": "¥¥"
+      },
+      "description": "Guests gather around one large...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "DIALOGUE",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/dialogue-1200268",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1200268",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/dbe52c9053eb48c4a34459d27fb822d5.jpg?w=500&format=webp",
+    "details": {
+      "name": "DIALOGUE",
+      "address": "3-23-21 Kitazawa, Setagaya-ku, Tokyo, 155-0031, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "Since the days of their apprenticeship,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Arrocería Sal y Amor",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/arroceria-sal-y-amor",
+    "cuisine": "Spanish",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193849",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/3c8bc218ac334640bf98aa56e03a9a60.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Arrocería Sal y Amor",
+      "address": "B1F, 12-19 Daikanyamacho, Shibuya-ku, Tokyo, 150-0034, Japan",
+      "details": {
+        "Cuisine": "Spanish",
+        "Price": "¥¥"
+      },
+      "description": "Folk songs play in the background...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Hibino Chukashokudo",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/hibino-chukashokudo",
+    "cuisine": "Chinese",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1199632",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/4b9be4a2ef01486095c629949ff0c77b.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Hibino Chukashokudo",
+      "address": "1-33-11 Uehara, Shibuya-ku, Tokyo, 151-0064, Japan",
+      "details": {
+        "Cuisine": "Chinese",
+        "Price": "¥¥",
+        "Good for": "Groups"
+      },
+      "description": "Inside a modern space enveloped in the...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "YAKUMO",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/yakumo",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194197",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/18a247d69f624d01abea6ed12e436f93.png?w=500&format=webp",
+    "details": {
+      "name": "YAKUMO",
+      "address": "3-6-15 Higashiyama, Meguro-ku, Tokyo, 153-0043, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Worth Queueing For\n                                    \n                                        Solo dining"
+      },
+      "description": "Customers flock to Yakumo for its famous wonton ramen. Two types of...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Le cabaret",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/le-cabaret-1194236",
+    "cuisine": "French",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194236",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/4f642aa4b40d41389c91a76e47559362.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Le cabaret",
+      "address": "8-8 Motoyoyogicho, Shibuya-ku, Tokyo, 151-0062, Japan",
+      "details": {
+        "Cuisine": "French",
+        "Price": "¥¥"
+      },
+      "description": "A place to enjoy organic wine...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "REI",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/rei",
+    "cuisine": "Chinese",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1195439",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/4b7e4388942445dc9839019b32cc1f28.jpeg?w=500&format=webp",
+    "details": {
+      "name": "REI",
+      "address": "10-8 Motoyoyogicho, Shibuya-ku, Tokyo, 151-0062, Japan",
+      "details": {
+        "Cuisine": "Chinese",
+        "Price": "¥¥"
+      },
+      "description": "The concept is ‘neo-machichuka’,...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Cristiano's",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/cristiano-s",
+    "cuisine": "Portuguese",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193935",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/72dfbad3037943dfa410aa6d12ff7323.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Cristiano's",
+      "address": "1-51-10 Tomigaya Shibuya-ku, Tokyo, 151-0063, Japan",
+      "details": {
+        "Cuisine": "Portuguese",
+        "Price": "¥¥"
+      },
+      "description": "Japan and Portugal built a friendship...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Teuchi Asama",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/teuchi-asama",
+    "cuisine": "Ramen",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1240752",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/9e67127e3eb24d40834926440ef56259.jpg?w=500&format=webp",
+    "details": {
+      "name": "Teuchi Asama",
+      "address": "2-13-7 Kamimeguro, Meguro-ku, Tokyo, 153-0051, Japan",
+      "details": {
+        "Cuisine": "Ramen",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The inclusion of ‘teuchi’ in the shop’s name reflects the distinctive...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "Mochibuta Tonkatsu Taiyo",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/mochibuta-tonkatsu-taiyo",
+    "cuisine": "Tonkatsu",
+    "price": "¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1194189",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/95a4c492f3a1496aac1eb3a02c5fb52f.jpeg?w=500&format=webp",
+    "details": {
+      "name": "Mochibuta Tonkatsu Taiyo",
+      "address": "3-22-7 Koyama, Shinagawa-ku, Tokyo, 142-0062, Japan",
+      "details": {
+        "Cuisine": "Tonkatsu",
+        "Price": "¥",
+        "Good for": "Solo dining"
+      },
+      "description": "The shop takes such pride in the quality of its pork—Mochibuta, a domestic...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  },
+  {
+    "name": "jeeten",
+    "link": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/jeeten",
+    "cuisine": "Chinese",
+    "price": "¥¥",
+    "location": "Tokyo, Japan",
+    "city": "Tokyo",
+    "region": "Tokyo",
+    "district": null,
+    "distinction": "BIB_GOURMAND",
+    "michelin_id": "1193965",
+    "image": "https://prod-pics.guide.michelin.com/api/public/content/5bb0fd5373924999aeacda111f031535.jpeg?w=500&format=webp",
+    "details": {
+      "name": "jeeten",
+      "address": "3-2-3 Nishihara, Shibuya-ku, Tokyo, 151-0066, Japan",
+      "details": {
+        "Cuisine": "Chinese",
+        "Price": "¥¥"
+      },
+      "description": "The billboard says ‘Chinese home...",
+      "phone": null,
+      "website": "https://intercom.help/michelin-guide-contact-us/en/",
+      "hours": {},
+      "distinctions": []
+    }
+  }
+]
